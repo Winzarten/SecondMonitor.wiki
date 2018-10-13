@@ -1,5 +1,5 @@
 ## Overview
-This window allows the user to set the operating parameters for the car he/she is currently driving. These parameters include optimal brake temeperature and temeperature operational window, optimal tyre temperatures and brake temperatures window, optimal tyre pressures and pressure window. The window uses the unit of meassurement set by the user. These settings are saved and persist after application closes.
+This window allows the user to set the operating parameters for the car he/she is currently driving. These parameters include optimal brake temeperature and brake operational window, optimal tyre temperatures and tyre window, optimal tyre pressures and pressure window. The window uses the unit of meassurement set by the user. These settings are saved and persist after application closes.
 
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/SecondMonitor_CarSettingsWindow.png]]
 
