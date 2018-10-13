@@ -1,1 +1,5 @@
-Welcome to the SecondMonitor wiki!
+Welcome to the SecondMonitor wiki! Here you can find more detailed description of some of the features available in the app
+
+## Features
+
+* [Car Settings Window](https://github.com/Winzarten/SecondMonitor/wiki/Car-Settings-Window) 
