@@ -4,10 +4,27 @@ This window allows the user to set the operating parameters for the car he/she i
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/SecondMonitor_CarSettingsWindow.png]]
 
 ### Window overview
+The window is split into 2 main section - brakes and tyres.
+
+**Brakes Section**
+
+In the brakes section it is possible to specify:
+* Ideal Brake Temperature
+* Ideal Temperature Window
+
+**Tyres Section**
+
+Below the brakes section you're able to select the tyre compound you would like to edit. The selected compound is editable on the right. There it is possible to specify the optimal working temperature and pressure. The **World** icon indicates a global compound. The difference between global and local compounds are specified below.
+
+
 
 ### How tyres work
 
-Single car can have different compounds associated. The application differenties between two groups of compounds **global ** and **local**.
+Single car can have different compounds associated. The application differenties between two groups of compounds **global** and **local**.
 
-* Global compounds - These are available only in certain sims (currently only in Assetto Corsa). In these sims all newly encounterd tyre compounds are inserted into the global compounds pool. Changes to these compounds affect all cars that use this compound, and don't have a local copy created by the user. 
+* Global compounds - These are available only in certain sims (currently only in Assetto Corsa). In these sims all newly encounterd tyre compounds are inserted into the global compounds pool. Changes to these compounds affect all cars that use this compound, and don't have a local copy created by the user.
+
 * Local compounds - These tyre compounds are saved as part as the car profile. As such, changes only affects this single car. This allows to have multiple cars with the same compound name, but with different compound properties. In sims that work mainly with global compounds it is necessary to manualy create local copies using the appropriate button in the application. In other sims the application automatically inserts newly encourted tyres into the local tyres pool. It is important to note that the application only displays the tyre/car combo it has already seen.
+
+### Settings file
+The settings file is, by default, located in \Documents\SecondMonitor\Settings\ where each sim played has each own config file.
