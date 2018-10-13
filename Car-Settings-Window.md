@@ -10,7 +10,7 @@ The window is split into 2 main section - brakes and tyres.
 
 In the brakes section it is possible to specify:
 * Ideal Brake Temperature
-* Ideal Temperature Window
+* Ideal Brake Temperature Window
 
 **Tyres Section**
 
