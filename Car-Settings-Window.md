@@ -1,5 +1,5 @@
 ## Overview
-This window allows the user to set the operating parameters for the car he/she is currently driving. These parameters include optimal brake temeperature and brake operational window, optimal tyre temperatures and tyre window, optimal tyre pressures and pressure window. The window uses the unit of meassurement set by the user. These settings are saved and persist after application closes.
+This window allows the user to set the operating parameters for the car he/she is currently driving. These parameters include optimal brake temeperatures, optimal tyre temperatures and optimal tyre pressures. The window uses the unit of meassurement set by the user. These settings are saved and persist after application closes.
 
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/SecondMonitor_CarSettingsWindow.png]]
 
@@ -9,14 +9,20 @@ The window is split into 2 main section - brakes and tyres.
 **Brakes Section**
 
 In the brakes section it is possible to specify:
-* Ideal Brake Temperature
-* Ideal Brake Temperature Window
+
+* Minimal Ideal Brake Temperature - start of the operating temperature the brakes should be kept at for maximum effectivness.
+* Maximum  Ideal Brake Temperature - end of the operating temperature the brakes should be kept at for maximum effectivness.
 
 **Tyres Section**
 
 Below the brakes section you're able to select the tyre compound you would like to edit. The selected compound is editable on the right. There it is possible to specify the optimal working temperature and pressure. The **World** icon indicates a global compound. The difference between global and local compounds are specified below.
 
+In tyres section the user is able to specify
 
+* Minimal Ideal Tyre Temperature - start of the operating temperature the tyres should be kept at for maximum effectivness.
+* Maximum Ideal Tyre Temperature - end of the operating temperature the tyres should be kept at for maximum effectivness.
+* Minimal Ideal Tyre Pressure- start of the operating pressure the tyres should be kept at for maximum effectivness.
+* Maximum Ideal Tyre Pressure- end of the operating pressure the tyres should be kept at for maximum effectivness.
 
 ### How tyres work
 
