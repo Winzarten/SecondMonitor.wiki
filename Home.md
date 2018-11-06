@@ -4,3 +4,4 @@ Welcome to the SecondMonitor wiki! Here you can find more detailed description o
 
 * [Car Settings Window](https://github.com/Winzarten/SecondMonitor/wiki/Car-Settings-Window) 
 * [Fuel Calculator](https://github.com/Winzarten/SecondMonitor/wiki/Fuel-Calculator)
+* [Track Map](https://github.com/Winzarten/SecondMonitor/wiki/Track-Map)
