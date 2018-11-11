@@ -24,4 +24,5 @@ The application doesn't have any map data included with it, instead it builds a 
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TrackMapSidepanel.png]]
 
 When the user hovers about the map a side panel is shown
+*  **Rotate Map** - Rotates the map 90 degrees clockwise/counter-clockwise
 *  **Delete Map** - Deletes the current map and forces the application to re-learn the track. This is usefull when the map is not precice enough, maybe because of a spin, or other error during the timed lap used for map generation
