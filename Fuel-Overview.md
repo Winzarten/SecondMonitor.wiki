@@ -1,6 +1,8 @@
 # Overview
 Fuel overview allows the user to monitor fuel levels, consumption and predicted endurance. The amount of information presented is dependant on the session currently ran. The fuel overview control is automatically reset between sessions, so the information shown are based on the current session only.
 
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/FuelMonitor_basic.png]]
+
 ## Information available in all sessions
 This information is available in all sessions:
 
@@ -18,6 +20,8 @@ These buttons are avaialbe in all sessions:
 * Reset - Resets the fuel overview.
 
 ## Information available in races
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/FuelMonitor_expanded.png]]
 The fuel overview presents additional information during races to better estimate the difference between fuel required to finish the session and the fuel currently in tank.
 
 * ΔTime - Shown after the **Time** information. Shows the difference between the time remaining in the session and the estimated endurance. Negative number means that the endurence is less then the remaining time (not enough fuel).
