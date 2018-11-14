@@ -1,9 +1,9 @@
 # Overview
 Fuel overview allows the user to monitor fuel levels, consumption and predicted endurance. The amount of information presented is dependant on the session currently ran. The fuel overview control is automatically reset between sessions, so the information shown are based on the current session only.
 
-[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/FuelMonitor_basic.png]]
-
 ## Information available in all sessions
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/FuelMonitor_basic.png]]
 This information is available in all sessions:
 
 * Fuel Level - Shows the current fuel level
