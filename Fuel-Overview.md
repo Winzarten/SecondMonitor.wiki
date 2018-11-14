@@ -4,6 +4,7 @@ Fuel overview allows the user to monitor fuel levels, consumption and predicted 
 ## Information available in all sessions
 
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/FuelMonitor_basic.png]]
+
 This information is available in all sessions:
 
 * Fuel Level - Shows the current fuel level
