@@ -45,7 +45,8 @@ In practice the color is based on the amount of laps of fuel remaining.
 As qualification is usually run with as least fuel as possible, it doesn't make much sense to monitor the fuel situation. As such, coloring is disabled in qualification.
 
 ### Colors for Race
-The color in race is based on the remaining Laps/Time and the fuel remaining.
+The color in race is based on the remaining Laps/Time and the fuel remaining. The colors in races are enabled after the first lap, this is to assure that the color is based on meaningfull data.
+
 * Green - There should be definitely enough fuel to finish the race. For Lapped session that means there is enough fuel for the session + 1.5 laps. For timed session it means there is enough time for the session to finish + 3 minutes.
 * Orange - There is enough fuel to fininsh the session (based on current consumption), but without a safety buffer. It is a good idea to keep checking the deltas to see if fuel saving will be required.
 * Red - There is not enough fuel to fininsh the session. Refueling will most likely be required.
