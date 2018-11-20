@@ -2,6 +2,7 @@ Welcome to the SecondMonitor wiki! Here you can find more detailed description o
 
 ## Features
 
+* [Driver Marking](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
 * [Car Settings Window](https://github.com/Winzarten/SecondMonitor/wiki/Car-Settings-Window) 
 * [Fuel Overview](https://github.com/Winzarten/SecondMonitor/wiki/Fuel-Overview)
 * [Fuel Calculator](https://github.com/Winzarten/SecondMonitor/wiki/Fuel-Calculator)
