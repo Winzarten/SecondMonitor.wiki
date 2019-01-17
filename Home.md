@@ -17,7 +17,7 @@ Second monitor provides realtime session, timing and car status information.
 # Telemetry Viewer (WIP)
 Telemetry Viewer allows the view and analysis of telemetry data that the main second monitor application captures during a session. The data are clearly organized into individual sessions and laps. The basic usage of the application is explained in the topics below:
 
-* [Enabling telemetry logging](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
-* [Launcing Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
-* [Using Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
-* [Telemetry Viewer options](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
+* [Enabling telemetry logging](https://github.com/Winzarten/SecondMonitor/wiki/Enabling-telemetry-logging) 
+* [Launcing Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Launcing-Telemetry-Viewer) 
+* [Using Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Using-Telemetry-Viewer) 
+* [Telemetry Viewer options](https://github.com/Winzarten/SecondMonitor/wiki/Telemetry-Viewer-options) 
