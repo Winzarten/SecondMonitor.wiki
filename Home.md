@@ -1,6 +1,10 @@
-[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/SecondMonitor.png]]
+Welcome to the SecondMonitor wiki! Here you can find more detailed description of some of the features available in both of the included application. Second Monitor and its associated Telemetry Viewer
 
-Welcome to the SecondMonitor wiki! Here you can find more detailed description of some of the features available in the app
+# Second Monitor
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/SecondMonitor.png]]
+Second monitor provides realtime session, timing and car status information.
+
 
 ## Features
 
@@ -9,3 +13,11 @@ Welcome to the SecondMonitor wiki! Here you can find more detailed description o
 * [Fuel Overview](https://github.com/Winzarten/SecondMonitor/wiki/Fuel-Overview)
 * [Fuel Calculator](https://github.com/Winzarten/SecondMonitor/wiki/Fuel-Calculator)
 * [Track Map](https://github.com/Winzarten/SecondMonitor/wiki/Track-Map)
+
+# Telemetry Viewer (WIP)
+Telemetry Viewer allows the view and analysis of telemetry data that the main second monitor application captures during a session. The data are clearly organized into individual sessions and laps. The basic usage of the application is explained in the topics below:
+
+* [Enabling telemetry logging](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
+* [Launcing Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
+* [Using Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
+* [Telemetry Viewer options](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
