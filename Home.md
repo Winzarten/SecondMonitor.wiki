@@ -17,7 +17,7 @@ Second monitor provides realtime session, timing and car status information.
 * [Fuel Overview](https://github.com/Winzarten/SecondMonitor/wiki/Fuel-Overview)
 * [Fuel Calculator](https://github.com/Winzarten/SecondMonitor/wiki/Fuel-Calculator)
 * [Track Map](https://github.com/Winzarten/SecondMonitor/wiki/Track-Map)
-
+* [Known Issues](https://github.com/Winzarten/SecondMonitor/wiki/Known-Issues)
 
 # Telemetry Viewer (WIP)
 Telemetry Viewer allows to view and analyse the telemetry data that the main second monitor application captures during a session. The data are saved per completed lap and grouped into individual sessions. The basic usage of the application is explained in the topics below:
