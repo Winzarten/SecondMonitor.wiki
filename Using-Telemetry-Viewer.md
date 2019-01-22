@@ -12,3 +12,5 @@ The application workspace is split into several controls, the function of each i
 
 ### Replay Control
 
+### Inputs & Wheel Status
+
