@@ -1,6 +1,8 @@
 ## Application Organization
 
-The application workspace is split into several controls, the function of each is detail below.
+The application workspace is split into several areas, the function of each is detail below.
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/TelemetryViewer_Parts.png]]
 
 ### Session Summary
 
