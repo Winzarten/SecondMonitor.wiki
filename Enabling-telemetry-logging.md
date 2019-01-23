@@ -4,7 +4,7 @@ Because of the added disk space requirements, the logging of telemetry details i
 
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/TV_EnableSettings.png]]
 
-* **Enable Telemetry ** - Enables or disables the logging of telemetry data
+* **Enable Telemetry** - Enables or disables the logging of telemetry data
 * **Telemetry Data interval** - Defines the minimal time interval, in miliseconds, between two data points. The default value of 16ms represents logging at 60fps. In reality the typical interval between two points will be bigger, because of internal delays, and frequency the data from simulators are fetched in general (most sims are fetched each 10ms).
 * **Maximum Session Stored** - The application will keep only the most recent X recent sessions, to avoind consumed space creep. If the number of stored sessions exceeds this number, then the oldes session in deleted.
 
