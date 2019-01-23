@@ -1,6 +1,6 @@
 ## Enabling Telemetry Logging
 
-Because of the added disk space requirements, the logging of telemetry details is disabled by default. To enable it, open the _Options_ of the Second Monitor main application. There are three settings affecting the logging of telemetry data
+Because of the added disk space requirements, the logging of telemetry details is disabled by default. To enable it, open the _Options_ of the Second Monitor main application. There are three settings affecting the logging of telemetry data.
 
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/TV_EnableSettings.png]]
 
