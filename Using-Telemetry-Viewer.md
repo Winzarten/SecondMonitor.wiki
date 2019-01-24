@@ -10,9 +10,10 @@ Session summary presents a brief summary of the currently opened session. This i
 ### Lap Selector
 Lap selector contains list of the laps that were recorded in that sessions. Here you can select laps you would like analyse together, and also change the color with which the lap will be displayed in the charts and track map. Lap data are loaded into the memory the first time they are selected. This process can take a little bit, depending on the length of the map, and the frequency of data point. Selecting and deselecting of laps that were already loaded is instantaneously.
 
-Next to the list of available laps is the **Reference lap** selector. This allows you to select any of the loaded lap as the _refrence lap_. The data from reference lap are displayed at the _Inputs & Wheel Status_, and also defines which lap the _replay control_ controls.
+Next to the list of available laps is the **Reference lap** selector. This allows you to select any of the loaded lap as the _refrence lap_. The data from reference lap are displayed at the _Inputs & Wheel Status_, and also defines which lap the _replay control_ uses for reference. For more details see the Replay Control area.
 
 ### Track Map Area
+
 
 ### Charts Area
 
