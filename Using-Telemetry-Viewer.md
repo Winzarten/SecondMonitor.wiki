@@ -54,7 +54,22 @@ _Sync With Other Charts:_ This options defines if changing the view in one chart
 
 ### Replay Control
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/ReplayControl.png]]
+This control controls the replay capability of the application. Before using the control it is necessary to understand some of the applications concepts. 
+
+**Reference Lap:** From all the loaded lap, a one lap is always considered as reference lap. This is the lap that is primarily controlled by the replay control. 
+
+**Selecting Distance:** Distance is selecting to moving the slider. This sets the distance for the Reference Lap. The distance for non-reference lap is picked so, the time of the reference lap at the given distance matched the time of the non-reference lap. So it is quiclky obvious is how fater/slower was each lap.
+
+**Sync Distance Concept:** Lets say you have a lap that was quick in the last corner, but slower overall. You don't care about the rest of the lap, but just want to visualise the difference in that last corner. This can be done by sync distance. Sync distance automatically shift all non-refernce laps, so they intercept at the selected distance. This way it is possible to negate all the gains/loss before the synchronization points.
+
+**Control Buttons:**
+* Previous Frame - Moves to the previous data point for the reference lap.
+* Stop - Stops the replay.
+* Play - Starts the real-time replay for all displayed laps.
+* Next Frame - Moves to the next data point for the reference lap.
+* Sync Distance - Synchronizes the distance for all selected laps.
 
 ### Inputs & Wheel Status
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/tyreDetails.png]]
 
+Shows the input and wheel data for the reference lap at the selected distance.
