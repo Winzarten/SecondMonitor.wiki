@@ -28,3 +28,4 @@ Telemetry Viewer allows to view and analyse the telemetry data that the main sec
 * [Launcing Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Launcing-Telemetry-Viewer) 
 * [Using Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Using-Telemetry-Viewer) 
 * [Telemetry Viewer options](https://github.com/Winzarten/SecondMonitor/wiki/Telemetry-Viewer-options) 
+* [Known Issues](https://github.com/Winzarten/SecondMonitor/wiki/Known-Issues-(Telemetry-Viewer)) 
