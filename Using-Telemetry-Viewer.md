@@ -18,7 +18,7 @@ Next to the list of available laps is the **Reference lap** selector. This allow
 
 ### Track Map Area
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/MapArea.png]]
-Track area shows the map of the track with colored lines of all the loaded laps.
+Track area shows the map of the track with colored lines of all the loaded laps. The current postion of a Lap is shown by a colored circle with the number of the lap in the middle of that circle.
 
 **Map Controls:**
 * Mouse Wheel - Zoom in & out
@@ -39,6 +39,18 @@ _NOTE: Track Map is not part of the telemetry data package, but it is loaded fro
 
 ### Charts Area
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/charts.png]]
+Charts display the value of a quantity plotted over distance, or time, depending on the settings. The unit of the quantity is often affected by the Unit selection in the main Second Monitor application (both metric and imperial units are supported). There is no hard limit on how many laps can be loaded into charts at once, just note that too many charts, with high datapoint density will degrade performance of chart operations. The current lap position is shown by a vertical line.
+
+The chart area of individual charts can be resized by draging the bottom edge of the chart.
+
+**Operating the Charts**
+* Left Mouse Click - Click on a chart line to show a tracker showing values of the chart line at that point.
+* Mouse Wheel - Zoom in & out the chart.
+* Right Mouse Button - Pan the chart. 
+* Ctrl + Right Mouse Button - Drag a rectangle to define the zoom area.
+* _Home_ button - Resets the chart view.
+
+_Sync With Other Charts:_ This options defines if changing the view in one chart will change the view in all other charts, which have this option enabled, as well. This ensures that all charts display the same portion of the lap.
 
 ### Replay Control
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/ReplayControl.png]]
