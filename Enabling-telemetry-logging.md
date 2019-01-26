@@ -10,4 +10,6 @@ Because of the added disk space requirements, the logging of telemetry details i
 
 All completed, valid laps, are saved immediately after completion. A session is available for analysis after a first lap within that session is completed.
 
+_Note: Space Requirements:_ The space requirements for telemetry logging are not insignificant. A single 3.5 minutes lap on the default 16ms settings consumes around 20mb of harddrive storage. A full race session can easily require more than 400MB of data.
+
 _Note: Performance Impact of Telemetry Logging:_ There shouldn't be any perceived cpu usage increase because of telemery logging, as there is no filtering, or any other algorithmical processing, done on the data, and they are stored as they come.
