@@ -1,19 +1,30 @@
-These are the steps required to get Second Monitor running on a separate computer:
+These are the steps required to get Second Monitor running on a separate computer. Note, this feature is still **EXPERIMENTAL**, as there is no filtering logic applied to the data, the bandwith requirements can get quite absurd..seeing numbers around 20mbps for a full grid is not uncommon.
+
 ## Server Computer Configuration (Computer Running the Sim)
-1. Install the Second Monitor 
-1. Start the "ManagePlugins.exe" application
-1. Enable "Data Broadcast Server" plugin and disable "Timing UI plugin"
-1. Confirm the change by clicking on the checkmark icon
-1. Start the Second Monitor Application
-1. If you have followed the steps, the a "Second Monitor Broadcast Server" UI should open. (It is normal for the input numbers to be changing)
+* Install the Second Monitor 
+* Start the "ManagePlugins.exe" application
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/managePluginsLocation.png]]
+* Enable "Data Broadcast Server" plugin and disable "Timing UI" plugin
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/ManagePlugins_Databroadcast.png]]
+* Confirm the change by clicking on the checkmark icon
+* Start the Second Monitor Application
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/BrodcastServer.png]]
+* If you have followed the steps, then the "Second Monitor Broadcast Server" UI should open. (It is normal for the input numbers to be changing)
 
 ## Client Computer Configuration (Computer Running the Second Monitor Timing app)
-1. Install the Second Monitor 
-1. Start the "ManagePlugins.exe" application
-1. Enable "Enable Remote Connector"
-1. Enter IP Address of the computer the Server is running at.
-1. Confirm the change by clicking on the checkmark icon
-1. Start the Second Monitor Application
+* Install the Second Monitor 
+* Start the "ManagePlugins.exe" application
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/managePluginsLocation.png]]
+* Enable "Enable Remote Connector"
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/ManagePlugins_Remoteconnector.png]]
+* Enter IP Address of the computer the Server is running at.
+* Confirm the change by clicking on the checkmark icon
+* Start the Second Monitor Application
 
 ## Checking if the connection works
 It is possible to check if the connection is working without any sim running.
@@ -22,9 +33,13 @@ It is possible to check if the connection is working without any sim running.
 * If the server is running, and no simulator is detected, the server will generate a random "input" package each second. You should see the changing values.
 * You can see the list of connected clients on the left side.
 
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/BroadCastServer_Connected.png]]
+
 ### Confirmation on client side
 * If the server is running, and no simulator is detected, the server will generate a random "input" package each second. You should see the changing values in the pedal input window on the client app.
 * You should also the "Remote" label in simulator name.
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/SecondMonitor_Remote.png]]
 
 ## Q&A
 **Q:** Is there any quick way to find the IP of the server computer?
