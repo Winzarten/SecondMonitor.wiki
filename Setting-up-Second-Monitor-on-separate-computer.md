@@ -1,4 +1,4 @@
-These are the steps required to get SEcond Monitor running on a separate computer:
+These are the steps required to get Second Monitor running on a separate computer:
 ## Server Computer Configuration (Computer Running the Sim)
 1. Install the Second Monitor 
 1. Start the "ManagePlugins.exe" application
