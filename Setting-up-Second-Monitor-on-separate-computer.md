@@ -48,7 +48,7 @@ On default, the application will retransmit every data package it retreives from
 * **Enable** - Enables and disables the "Network utilization/conservation" logic. If disabled all generated packages are transmitted to clients.
 * **Package Rate** - The rate, in miliseconds, packages containing small, general information (i.e. pedal inputs), are sent.
 * **Player Info Rate** - The rate, in miliseconds, information about the player is send. This includes position, location on track, car status, and all telemetry relevant data. Because of this, this setting has direct inpact on the quality of telemetry data gathered on the client machines. 
-* **Non-Player info ratio** - The rate, in miliseconds, information about other drivers. This includes position, location on track, lap times....
+* **Non-Player Info Rate** - The rate, in miliseconds, information about other drivers. This includes position, location on track, lap times....
 
 ## Q&A
 **Q:** Is there any quick way to find the IP of the server computer?
