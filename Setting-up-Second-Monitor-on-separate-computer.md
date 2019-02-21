@@ -28,6 +28,7 @@
 It is possible to check if the connection is working without any sim running.
 
 ### Confirmation on server side
+* If server initialization was successful, and the server is listening on the defined port, then a green rectangle will be shown in the bottom right part.
 * If the server is running, and no simulator is detected, the server will generate a random "input" package each second. You should see the changing values.
 * You can see the list of connected clients on the left side.
 
