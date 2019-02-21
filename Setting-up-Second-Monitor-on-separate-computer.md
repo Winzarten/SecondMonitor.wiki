@@ -1,3 +1,5 @@
+Since version 4.0.0 it is possible to run Second Monitor main application on different computer, then the simulator is running. These are the steps required to configure Second Monitor on both computers for it work:
+
 ## Server Computer Configuration (Computer Running the Sim)
 * Install the Second Monitor 
 * Start the "ManagePlugins.exe" application
