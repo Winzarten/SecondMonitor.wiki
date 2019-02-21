@@ -1,5 +1,3 @@
-These are the steps required to get Second Monitor running on a separate computer. Note, this feature is still **EXPERIMENTAL**, as there is no filtering logic applied to the data, the bandwith requirements can get quite absurd..seeing numbers around 20mbps for a full grid is not uncommon.
-
 ## Server Computer Configuration (Computer Running the Sim)
 * Install the Second Monitor 
 * Start the "ManagePlugins.exe" application
@@ -40,6 +38,16 @@ It is possible to check if the connection is working without any sim running.
 * You should also the "Remote" label in simulator name.
 
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/SecondMonitor_Remote.png]]
+
+## Network Utlization Settings
+On default, the application will retransmit every data package it retreives from the application. As data packages are retreived each 10-15ms, this can result in up to 30mbit of data usage for full grids. This should not cause problems if you're in a lan enviroment, connected via an ethernet cable, or one of the newer wifi standards (Wifi operating in the 5Ghzs ranges). Should it cause problems, the application offers settings which can drastically reduce required bandwith, at cost of rate of update. These settings needs to be changed on the server installation, and affect all connected clients.
+
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/NetworkSettings.png]]
+
+* **Enble** - Enables and disables the "Network utilization/conservation" logic. If disabled all generated packages are transmitted to clients.
+* **Package Rate** - The rate, in miliseconds, packages containing small, general information (i.e. pedal inputs), are sent.
+* **Player Info Rate** - The rate, in miliseconds, information about the player is send. This includes position, location on track, car status, and all telemetry relevant data. Because of this, this setting has direct inpact on the quality of telemetry data gathered on the client machines. 
+* **Non-Player info ratio** - The rate, in miliseconds, information about other drivers. This includes position, location on track, lap times....
 
 ## Q&A
 **Q:** Is there any quick way to find the IP of the server computer?
