@@ -41,7 +41,7 @@ It is possible to check if the connection is working without any sim running.
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/SecondMonitor_Remote.png]]
 
 ## Network Utlization Settings
-On default, the application will retransmit every data package it retreives from the simulator. As data packages are retreived each 10-15ms, this can result in up to 30mbit of data usage for full grids. This should not cause problems if you're in a lan enviroment, connected via an ethernet cable, or one of the newer wifi standards (Wifi operating in the 5Ghzs ranges). Should it cause problems, the application offers settings which can drastically reduce required bandwith, at cost of rate of update. These settings needs to be changed on the server installation, and affect all connected clients.
+On default, the application will retransmit every data package it retreives from the simulator. As data packages are retreived each 10-15ms, this can result in up to 30mbit of data usage for full grids. This should not cause problems, if you're in an lan enviroment, connected via an ethernet cable, or one of the newer wifi standards (Wifi operating in the 5Ghzs ranges). Should it cause problems, the application offers settings which can drastically reduce required bandwith, at cost of rate of update. These settings needs to be changed on the server installation, and affect all connected clients.
 
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/ClientServer/NetworkSettings.png]]
 
