@@ -20,7 +20,7 @@ Second monitor provides realtime session, timing and car status information.
 * [Known Issues](https://github.com/Winzarten/SecondMonitor/wiki/Known-Issues)
 
 ## Using Second Monitor on separate computer
-Since version 4.0.0 it is possible to use Second Monitor on separate computer, than the sim is running on.
+From version 4.0.0 it is possible to use Second Monitor on separate computer, than the sim is running on.
 Check the [Instructions.](https://github.com/Winzarten/SecondMonitor/wiki/Setting-up-Second-Monitor-on-separate-computer) 
 
 # Telemetry Viewer
