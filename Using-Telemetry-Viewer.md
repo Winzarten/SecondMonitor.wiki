@@ -7,7 +7,7 @@ The application workspace is split into several areas, the function of each of t
 ### Session Summary
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/SessionSummary.png]]
 
-Session summary presents a brief summary of the currently opened session. This is includes the date and time the session was run, simulator name, car name and lap number of the best lap of the sessions. This area also contains the button for opening another session, and a button to open the settings window.
+Session summary presents a brief summary of the currently opened session. This is includes the date and time the session was run, simulator name, car name and lap number of the best lap of the sessions. This area also contains the button for opening another session, combining laps from another session, with currently opened session, and a button to open the settings window.
 
 ### Lap Selector
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/LapSelector.png]]
