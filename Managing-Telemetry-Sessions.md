@@ -1,8 +1,8 @@
 ## Open/Combine Session Dialog
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/OpenSessionDialog.png]]
 
-Open/Combine session dialog is a dialog that is used for both openning a new session and combining an already opened session with another session. The dialog is contains two tabs, Archived and Recent sessions, from which session can be picked. Up to three icons can be present near to each session.
-* **Archive (Shelf with File icon)** - Archives the sessions. Only non-archived sessions can be archived. Archived sessions are kept indefinitely.
+Open/Combine session dialog is a dialog that is used for both openning a new session and combining an already opened session with another session. The dialog contains two tabs, Archived and Recent sessions, from which a session can be picked. Up to three icons can be present near to each session.
+* **Archive (Shelf with File icon)** - Archives the sessions. Only non-archived sessions can be archived. Archived sessions are kept indefinitely. Recent sessions adhere to the maximume kept session limit, that can be changed in the settings.
 * **Open Location (Folder icon)** - Opens location, on disk, where the session is physicaly stored. Usefull for copying individual lap files for sharing.
 * **Delete (X icon)** - Deletes the session.
 
