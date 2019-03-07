@@ -1,5 +1,5 @@
 ## Sharing Telemetry Data
-There two main ways how you could share telemetry data with another user. You can either share individual laps or entire sessions.
+There are two main ways how you can share telemetry data with another user. You can either share individual laps or entire sessions.
 
 ### Sharing individual lap(s).
 This is the prefered way for most use-cases, as whole session can get very big in size.
