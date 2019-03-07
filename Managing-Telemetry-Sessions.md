@@ -9,7 +9,7 @@ Open/Combine session dialog is a dialog that is used for both openning a new ses
 ## Openning Session
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/OpenSession.png]]
 
-Opening the new sessions, open a new sessions, so only laps from the newly opened session are available for viewing.  Clicking on the "Open Session" icon will open the Session selection dialog, where you can select any recent or archived session you would like to open.
+Opening the new sessions opens a new sessions, so only laps from the newly opened session are available for viewing.  Clicking on the "Open Session" icon will open the Session selection dialog, where you can select any recent or archived session you would like to open.
 
 ## Combining Sessions
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/addSession.png]]
