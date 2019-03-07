@@ -14,7 +14,7 @@ Opening the new sessions opens a new sessions, so only laps from the newly opene
 ## Combining Sessions
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/addSession.png]]
 
-It is possible to view laps from another sessions alongised the currently open session. To do this, click the "Add Session" icon, which will display the open session dialog. Only sessions ran on the same track/layout and in the same sim as the currently opened session are available for selection. After a session is selected all laps from the selected session are added to lap selector.
+It is possible to view laps from another sessions alongside the currently open session. To do this, click the "Add Session" icon, which will display the open session dialog. Only sessions ran on the same track/layout and in the same sim as the currently opened session are available for selection. After a session is selected all laps from the selected session are added to lap selector.
 
 ## Adding Laps from disk location
 [[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/AddCustomLapButton.png]]
