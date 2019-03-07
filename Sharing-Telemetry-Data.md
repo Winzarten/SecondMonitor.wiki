@@ -11,8 +11,8 @@ This is the prefered way for most use-cases, as whole session can get very big i
 1. Copy the laps files you would like to share, and share them.
 
 **How to Display:**
-1. Open any session that was recorded on the same track, as the laps you would like yo view.
-1. User "+" button below the Lap Selector
+1. Open any session that was recorded on the same track, as the laps you would like to view.
+1. Use the "+" button below the Lap Selector.
 1. Locate the laps you would like to add on the file system.
 
 ### Sharing whole sessions
