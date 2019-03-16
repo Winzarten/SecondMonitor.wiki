@@ -2,7 +2,7 @@
 
 * **All:**
   * Final lap completion for AI might not be timed properly. This is a precaution, because some sims (i.e. r3e, report lap completed for AI the moment the player crosses the finish line)
-  * Gap: while it is there, the implementation is very simple, just distance / speed, so it deviates a lot at higher distances. Thats why 30s +/- is the maximum it will show.
+
 * **Assetto Corsa**
   * AC doesn't provide temperature information for water and oil temps, so these will be frozen.
   * Not all cars in AC have brake temp simulated
