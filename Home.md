@@ -12,6 +12,7 @@ Second monitor provides realtime session, timing and car status information.
 * [Delta Bars](https://github.com/Winzarten/SecondMonitor/wiki/Delta-Bars) 
 * [Timing Grid](https://github.com/Winzarten/SecondMonitor/wiki/Timing-Grid) 
 * [Driver Marking](https://github.com/Winzarten/SecondMonitor/wiki/Driver-Marking) 
+* [Car Dashboard](https://github.com/Winzarten/SecondMonitor/wiki/Car-Dashboard)
 * [Car Status](https://github.com/Winzarten/SecondMonitor/wiki/Car-Status)
 * [Car Settings Window](https://github.com/Winzarten/SecondMonitor/wiki/Car-Settings-Window) 
 * [Fuel Overview](https://github.com/Winzarten/SecondMonitor/wiki/Fuel-Overview)
