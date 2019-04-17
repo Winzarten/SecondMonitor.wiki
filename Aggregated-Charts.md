@@ -11,7 +11,7 @@ Below is the list of aggregated chart, with a short description currently presen
 Histograms show the timed percentage distribution of measured values. In other words, it shows how often, from all measurement, was the value in the band represented by the bar. Important property of histogram chart is the band size, which determines how big the value range of each bar is. Each histogram has a default band size value, but this can be changed on the chart itself.
 
 ### RPM Histogram
-* **Filter:** None
+* **Filter:** Brake < 1%, Clutch < 1%
 * **Description**: RPM Histogram shows % of time spent in each RPM band. It shows one chart for all gears and then separate, smaller chart, for each gear. This chart is useful to see if you're spending the majority of time in the useful RPM range, and to see how much time you don't.
 
 ### Suspension Velocity Histogram
