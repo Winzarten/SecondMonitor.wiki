@@ -32,5 +32,5 @@ Scatter plot is a basic chart, which shows the relationship between two measured
 * **Description**: This chart shows the Horizontal Acceleration (forward/backward momentum), in relationship to RPM. This shows how fast the car is able accelerate, at given RPM, and gear. For this reason only data points where the player is applying full throttle are taken. Each gear has its own series and also separate chart. This chart can help with determining the rpm ranges the engine produces the most power. This is more useful in older cars, which usually don't have as flat power curve, as the new cars.
 
 ### Speed vs RPM
-* **Filter:** Clutch < 1%
+* **Filter:** Brake < 1%, Clutch < 1%
 * **Description**: This chart show the RPM, in relationship to speed. This chart can help with gearing set-up, as it shows at what rpm the car will be at given speed.
