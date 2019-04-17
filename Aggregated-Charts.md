@@ -1,7 +1,8 @@
 # Introduction
+Aggregated charts are an addition available in the telemetry viewer since version 4.5. Rather than direct comparison between two laps, the   aim of these charts is for the player to better understand the behavior of characteristics of the car/setup, thus aiding in setup improvement.
 
 ## Opening Aggregated Chart
-Aggregated chart
+Aggregated chart can be opened using the icon below the lap selector. This will open the aggregated chart selection, if at least one lap is loaded, and no laps are currently loading. The selected aggregated is opened in a new window and takes all data points of all selected laps. Unlimited number of charts can be opened at a single time.
 
 # List of Aggregated charts currently present
 Below is the list of aggregated chart, with a short description currently present in the application. Some charts have a filter for data points, and only those who match this filter are shown on the chart (i.e. throttle > 95%).
