@@ -4,6 +4,8 @@ Aggregated charts are an addition available in the telemetry viewer since versio
 ## Opening Aggregated Chart
 Aggregated chart can be opened using the icon below the lap selector. This will open the aggregated chart selection, if at least one lap is loaded, and no laps are currently loading. The selected aggregated is opened in a new window and takes all data points of all selected laps. Unlimited number of charts can be opened at a single time.
 
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/AggregatedCharts/selector.png]]
+
 # List of Aggregated charts currently present
 Below is the list of aggregated chart, with a short description currently present in the application. Some charts have a filter for data points, and only those who match this filter are shown on the chart (i.e. throttle > 95%).
 
@@ -11,10 +13,12 @@ Below is the list of aggregated chart, with a short description currently presen
 Histograms show the timed percentage distribution of measured values. In other words, it shows how often, from all measurement, was the value in the band represented by the bar. Important property of histogram chart is the band size, which determines how big the value range of each bar is. Each histogram has a default band size value, but this can be changed on the chart itself.
 
 ### RPM Histogram
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/AggregatedCharts/rpmHistogram.png]]
 * **Filter:** Brake < 1%, Clutch < 1%
 * **Description**: RPM Histogram shows % of time spent in each RPM band. It shows one chart for all gears and then separate, smaller chart, for each gear. This chart is useful to see if you're spending the majority of time in the useful RPM range, and to see how much time you don't.
 
 ### Suspension Velocity Histogram
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/AggregatedCharts/SuspVelocityHistogram.png]]
 * **Filter:** None
 * **Description**: Suspension Velocity Histogram shows the % of time the suspension is moving at a speed represented by the band. This is useful for damper fine-tuning. Each wheel has it's own chart. There are few basic properties to look at this chart.
   * Height of 0 band: Looking at the 0 band, on each of the 4 charts, tells us about the relative stiffness of suspension on each wheel. Considering the spring stiffness is the same, a higher 0 band means that the dampers are stiffer. Equally, a lower band means that the dampers are softer.
@@ -24,13 +28,16 @@ Histograms show the timed percentage distribution of measured values. In other w
 Scatter plot is a basic chart, which shows the relationship between two measured quantities (i.e relationship between speed and rpm). Each measurement is shown as a single point on the chart. Each chart can have multiple point series in it (i.e. one separate for each gear, or one for each wheel.)
 
 ### Horizontal Acceleration (Speed)
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/AggregatedCharts/HorizontalAccSpeed.png]]
 * **Filter:** Throttle > 95%, Brake < 1%, Clutch < 1%
 * **Description**: This chart show the Horizontal Acceleration (forward/backward momentum), in relationship to speed. This shows how fast the car is able accelerate, at given speed, and gear. For this reason only data points where the player is applying full throttle are taken. Each gear has its own series and also separate chart. This chart can help with finding the ideal shift points. Ideal place to shift is when the horizontal acceleration, of the next gear, at the same speed, is higher (or at least the same), as the current gear.
 
 ### Horizontal Acceleration (RPM)
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/AggregatedCharts/HorizontalAccRpm.png]]
 * **Filter:** Throttle > 95%, Brake < 1%, Clutch < 1%
 * **Description**: This chart shows the Horizontal Acceleration (forward/backward momentum), in relationship to RPM. This shows how fast the car is able accelerate, at given RPM, and gear. For this reason only data points where the player is applying full throttle are taken. Each gear has its own series and also separate chart. This chart can help with determining the rpm ranges the engine produces the most power. This is more useful in older cars, which usually don't have as flat power curve, as the new cars.
 
 ### Speed vs RPM
+[[https://github.com/Winzarten/SecondMonitor/blob/master/_githubStuff/TelemetryViewer/AggregatedCharts/SpeedRpm.png]]
 * **Filter:** Brake < 1%, Clutch < 1%
 * **Description**: This chart show the RPM, in relationship to speed. This chart can help with gearing set-up, as it shows at what rpm the car will be at given speed.
