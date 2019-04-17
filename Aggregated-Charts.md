@@ -1,21 +1,35 @@
 # Introduction
 
-## Openning Aggregated Chart
+## Opening Aggregated Chart
+Aggregated chart
 
 # List of Aggregated charts currently present
+Below is the list of aggregated chart, with a short description currently present in the application. Some charts have a filter for data points, and only those who match this filter are shown on the chart (i.e. throttle > 95%).
 
 ## Histogram
-Histogram shows the timed percentage distribution of measured values. In other words, it shows what percentage of all meassurement was the value in the band represented by the bar. Important property of histogram chart is the band size, which
+Histograms show the timed percentage distribution of measured values. In other words, it shows how often, from all measurement, was the value in the band represented by the bar. Important property of histogram chart is the band size, which determines how big the value range of each bar is. Each histogram has a default band size value, but this can be changed on the chart itself.
 
 ### RPM Histogram
 * **Filter:** None
-* **Description**: RPM Histogram shows % of time spent in each RPM band. It shows one chart for all gears and then seperate, smaller chart, for each gear. This chart is usefull to see if you're spending the majority of time in the usefull RPM range, and to see how much time you don't.
+* **Description**: RPM Histogram shows % of time spent in each RPM band. It shows one chart for all gears and then separate, smaller chart, for each gear. This chart is useful to see if you're spending the majority of time in the useful RPM range, and to see how much time you don't.
 
 ### Suspension Velocity Histogram
 * **Filter:** None
-* **Description**: Suspension Velocity Histogram shows the % of time the suspension is moving at a speed represented by the band. This is usefull for damper finetuning. Each wheel has it's own chart. There are few basic properties to look at this chart.
+* **Description**: Suspension Velocity Histogram shows the % of time the suspension is moving at a speed represented by the band. This is useful for damper fine-tuning. Each wheel has it's own chart. There are few basic properties to look at this chart.
   * Height of 0 band: Looking at the 0 band on each of the 4 charts tells us about the relative stiffness of suspension on each wheel. Considering the spring stiffness is the same, a higher 0 band means that the dampers are stiffer. Equally a lower band means that the dampers are softer.
-  * Histogram Symmetry: In most cases you're aiming for a symmetric histogram, centered at 0, because that means that bump and rebound dissipate equal amount of energy. If the suspension spents more time in bump region, then softening the bumps or stiffening the rebounds should make the chart more symmetric. The the same logic applies to the rebound area, if the chart is skewed in that direction, then softening the rebound or stiffening the bumb should make the chart more symmetric. In downforce cars rebound damping can be used to influence the attitude of the car, in such cases the chart will most likley not be symmetrical. 
-
+  * Histogram Symmetry: In most cases you're aiming for a symmetric histogram, centered at 0, because that means that bump and rebound dissipate equal amount of energy. If the suspension spends more time in bump region, then softening the bumps or stiffening the rebounds should make the chart more symmetric. The the same logic applies to the rebound area, if the chart is skewed in that direction, then softening the rebound or stiffening the bump should make the chart more symmetric. In downforce cars rebound damping can be used to influence the attitude of the car, in such cases the chart will most likely not be symmetrical.
 
 ## Scatter plot
+Scatter plot is a basic chart, which shows the relationship between two measured quantities (i.e relationship between speed and rpm). Each measurement is shown as a single point on the chart. Each chart can have multiple point series in it (i.e. one separate for each gear, or one for each wheel.)
+
+### Horizontal Acceleration (Speed)
+* **Filter:** Throttle > 95%, Brake < 1%, Clutch < 1%
+* **Description**: This chart show the Horizontal Acceleration (forward/backward momentum), in relationship to speed. This shows how fast the car is able accelerate, at given speed, and gear. For this reason only data points where the player is applying full throttle are taken. Each gear has its own series and also separate chart. This chart can help with finding the ideal shift points. Ideal place to shift is when the horizontal acceleration, of the next gear, at the same speed, is higher (or at least the same), as the current gear.
+
+### Horizontal Acceleration (RPM)
+* **Filter:** Throttle > 95%, Brake < 1%, Clutch < 1%
+* **Description**: This chart shows the Horizontal Acceleration (forward/backward momentum), in relationship to RPM. This shows how fast the car is able accelerate, at given RPM, and gear. For this reason only data points where the player is applying full throttle are taken. Each gear has its own series and also separate chart. This chart can help with determining the rpm ranges the engine produces the most power. This is more useful in older cars, which usually don't have as flat power curve, as the new cars.
+
+### Speed vs RPM
+* **Filter:** Clutch < 1%
+* **Description**: This chart show the RPM, in relationship to speed. This chart can help with gearing set-up, as it shows at what rpm the car will be at given speed.
