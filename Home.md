@@ -32,6 +32,7 @@ Telemetry Viewer allows to view and analyse the telemetry data that the main sec
 * [Enabling telemetry logging](https://github.com/Winzarten/SecondMonitor/wiki/Enabling-telemetry-logging) 
 * [Launcing Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Launcing-Telemetry-Viewer) 
 * [Using Telemetry Viewer](https://github.com/Winzarten/SecondMonitor/wiki/Using-Telemetry-Viewer) 
+* [Aggregated Charts](https://github.com/Winzarten/SecondMonitor/wiki/Aggregated-Charts) 
 * [Managing Telemetry Sessions](https://github.com/Winzarten/SecondMonitor/wiki/Managing-Telemetry-Sessions) 
 * [Sharing Telemetry Data](https://github.com/Winzarten/SecondMonitor/wiki/Sharing-Telemetry-Data) 
 * [Telemetry Viewer options](https://github.com/Winzarten/SecondMonitor/wiki/Telemetry-Viewer-options) 
