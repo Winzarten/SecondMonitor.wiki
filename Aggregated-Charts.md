@@ -5,6 +5,7 @@
 # List of Aggregated charts currently present
 
 ## Histogram
+Histogram shows the timed percentage distribution of measured values. In other words, it shows what percentage of all meassurement was the value in the band represented by the bar. Important property of histogram chart is the band size, which
 
 ### RPM Histogram
 * **Filter:** None
