@@ -20,6 +20,11 @@ Second monitor provides realtime session, timing and car status information.
 * [Track Map](https://github.com/Winzarten/SecondMonitor/wiki/Track-Map)
 * [Known Issues](https://github.com/Winzarten/SecondMonitor/wiki/Known-Issues)
 
+## Rating module (Available from version 5.0)
+Rating module is a sub-module of the second monitor main application, providing the ability of applying rating for single player races. This allows you to track your longterm progress and to also always run with AI appropriate to your level. This give individual SP races more context, and thus makes them more exiting to race.
+
+* [Tutorial](https://github.com/Winzarten/SecondMonitor/wiki/Rating-Tutorial)
+
 ## Using Second Monitor on separate computer
 From version 4.0.0 it is possible to use Second Monitor on separate computer, than the sim is running on.
 Check the [Instructions.](https://github.com/Winzarten/SecondMonitor/wiki/Setting-up-Second-Monitor-on-separate-computer) 
