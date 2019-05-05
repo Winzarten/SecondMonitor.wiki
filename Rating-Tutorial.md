@@ -108,7 +108,7 @@ The module fully supports multiclass races (if they are supported by the simulat
 
 ### Multiplayer
 
-This module is focused on singleplayer, and, by nature, doesn't work properly in multiplayer environment. In some sims it is possible to detect multiplayer session from the information they provided, and in those the rating module will disable itself automatically. For the rest you have to manually disable the module, either in options, or by using the checkbox on the bottom of the rating control.
+This module is focused on singleplayer, and, by nature, doesn't work properly in multiplayer environment. In some sims it is possible to detect multiplayer session from the information they provide, and in those the rating module will disable itself automatically. For the rest you have to manually disable the module, either in options, or by using the checkbox on the bottom of the rating control.
 
 ### What to race?
 If you are lacking inspiration on what to race next, the application will automatically generate a random class / track combination, from the classes and tracks you've run previously, and show it to you while you're in menu.
