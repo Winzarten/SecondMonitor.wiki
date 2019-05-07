@@ -21,7 +21,7 @@ And, if this is your first time running the application, you might want to take 
 
 ## Setting up singleplayer session
 
-Now start your favourite simulator. The application should detect the simulator, and show its name in the bottom left. Some simulators may require additional plugins to be present for the second monitor to work, if this is the case, you'll be informed about these prerequisites.
+Now start one of the supported simulator (currently, in the preview version, only r3e is supported). The application should detect the simulator, and show its name in the bottom left. Some simulators may require additional plugins to be present for the second monitor to work, if this is the case, you'll be informed about these prerequisites.
 
 Once in sim, select your desirable track and car. For the purpose of this tutorial, set-up a single class race. Choose AI difficulty you're comfortable with, and note the difficulty you've chosen. While the rating module can suggest difficulty, it doesn't make sense to use that functionality from the start, as this difficulty is based on your rating, which on this stage will be a initial, and the difficulty most likely doesn't match your performance.
 
